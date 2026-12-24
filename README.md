@@ -1,5 +1,5 @@
 # Привет, я Вадим 👋
-![Open to work](https://img.shields.io/badge/Open%20to%20work-green?style=for-the-badge&logo=github)
+[![Open to work](https://img.shields.io/badge/Open%20to%20work-%F0%9F%9F%A2-green)](mailto:fast_travel@bk.ru)
 **Python-разработчик | Автоматизация | Интеграции | AI-assisted**
 
 ## Обо мне
