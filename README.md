@@ -1,4 +1,5 @@
 # Привет, я Вадим 👋
+![Open to work](https://img.shields.io/badge/Open%20to%20work-green?style=for-the-badge&logo=github)
 **Python-разработчик | Автоматизация | Интеграции | AI-assisted**
 
 ## Обо мне
